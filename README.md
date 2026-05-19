@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hey there 👋
+
+🎓 **Computer Science Student**
+
+I am an Applied Computer Science student at the Wrocław University of Science and Technology (WUST). I'm passionate about solving complex problems through code, with a strong focus on data science, predictive modeling, and algorithm optimization. I treat programming as a highly practical tool, writing code whenever I need it to bring my own ideas to life or achieve specific personal goals.
+
+⚡ **Outside of coding**
+When I'm not writing code, you can usually find me hitting the gym, playing tennis, or unwinding with video games.
 
 <!--
 **BOTAGK/BOTAGK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
